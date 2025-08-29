@@ -1,0 +1,69 @@
+/* 내비 설정 */
+#top-nav-title{
+    font-size: 50px;
+    font-weight: 800;
+    color: #4e73df;
+    font-family: 'Paperlogy-8ExtraBold';
+    justify-content: center;
+    display: flex;
+  }
+
+  
+@media (max-width: 991px) {
+
+  /* 여기에 991px 이하에서 적용할 CSS 작성 */
+  .d-lg-inline {
+    display: inline!important;
+    scale: 90%;
+  }
+  .me-auto{
+    scale: 70%;
+  }
+  #top-nav-title{
+    scale: 70%;
+  }
+}
+
+@media (max-width: 767px) {
+  
+  /* 여기에 767px 이하에서 적용할 CSS 작성 */
+  .d-lg-inline {
+    display: inline!important;
+    scale: 70%;
+  }
+  .me-auto{
+    scale: 60%;
+  }
+  #top-nav-title{
+    scale: 50%;
+  }
+}
+
+@media (max-width: 716px) {
+  
+  /* 여기에 716px 이하에서 적용할 CSS 작성 */
+  .d-lg-inline {
+    display: inline!important;
+    scale: 60%;
+  }
+  .me-auto{
+    scale: 50%;
+  }
+  #top-nav-title{
+    scale: 50%;
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 611px) {
+  
+  /* 여기에 611px 이하에서 적용할 CSS 작성 */
+  .me-auto{
+    display: none;
+  }
+  #top-nav-title{
+    scale: 50%;
+    font-size: 2rem;
+    white-space: nowrap;
+  }
+}

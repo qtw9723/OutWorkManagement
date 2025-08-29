@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap');
+@font-face {
+  font-family: 'Pretendard-Regular';
+  src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Godo';
+  font-style: normal;
+  font-weight: 400;
+  src: url('//cdn.jsdelivr.net/korean-webfonts/1/corps/godo/Godo/GodoM.woff2') format('woff2'), url('//cdn.jsdelivr.net/korean-webfonts/1/corps/godo/Godo/GodoM.woff') format('woff');
+}
+@font-face {
+  font-family: 'yg-jalnan';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'printingboxBold';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/2507-1@1.0/printingboxBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Paperlogy-8ExtraBold';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+}
+/* 현황 카드 설정 */
+.location{
+  margin-left: 0px;
+  overflow: hidden;
+}
+.location-value{
+  white-space: pre-wrap;
+  max-width: 79%;
+  word-wrap: break-word;
+}
+.location-wrap{
+  display: flex;
+  justify-content: left;
+  align-items: start;
+}
+.card-body{
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+.scroll-text-wrapper {
+  display: inline-block;      /* 행선지: 옆에 붙음 */
+  width: 100%;                 /* 흘러가는 부분 가로폭 (원하는 만큼 조절) */
+  overflow: hidden;
+  vertical-align: middle;
+}
+.h1.font-weight-bold.text-gray-800{
+  margin-bottom: 0px;
+}
+.time{
+  font-size: 50%;
+  margin-left: 20px;
+}
+.card-name{
+  margin-bottom: 5px;
+  align-items: end;
+}
+.name{
+  font-size: 2.8rem;
+}
+
+.scroll-text {
+  white-space: nowrap;
+  display: inline-block;
+  animation: marquee 15s linear infinite;
+}
+
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); } /* 텍스트 길이의 절반만큼 이동 */
+}
+
+#content-wrapper{
+  font-family:'Paperlogy-8ExtraBold';
+}
+
+/* 내비 설정 */
+#top-nav-title{
+  font-size: 60px;
+  font-weight: 800;
+  color: #4e73df;
+  font-family: 'Paperlogy-8ExtraBold';
+}
+
+/* 사이드바 설정 */
+#accordionSidebar{
+  width: 50px;
+}
+.sidebar .sidebar-heading{
+  font-size: 20px;
+}
+.sidebar .nav-item .nav-link{
+  display: flex;           /* 좌우 배치를 위해 flex 사용 */
+  align-items: center;     /* 세로 중앙 정렬 */
+  justify-content: space-between; /* 좌우 끝으로 배치 */
+  gap: 5px;  
+  font-family: 'Paperlogy-8ExtraBold';
+  
+}
+.sidebar .nav-item .nav-link span.nav-name{
+  flex: 1;                  /* 왼쪽 공간 차지 */
+  text-align: left;         /* 왼쪽 정렬 */
+  font-size: 30px;
+}
+.sidebar .nav-item .nav-link span.status{
+  text-align: right;         /* 왼쪽 정렬 */
+  font-size: 30px;
+}
+#sidbardiv {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end; /* 오른쪽 끝 정렬 */
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.navbar-nav.bg-gradient-primary.sidebar.sidebar-dark.accordion{
+  width: 100%;
+
+}
+
+/* 유저카드 아이콘 */
+.img-state{
+  width: 3rem; height: 3rem;object-fit: contain;;
+  margin-bottom: 5px;
+  margin-right: 10px;
+  align-items: start;
+}
+.img-fluid{
+  width: 10rem; height: 10rem;object-fit: contain;;
+}
+.hidden{
+  visibility: hidden;
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+
+/* 로고 css */
+.logotext{
+  align-items: center;  /* 세로 중앙 정렬 */
+  justify-content: center;
+  text-decoration: none;
+  color: black;
+  overflow: hidden;
+  margin-left: 16px;
+  font-weight: 700; /* 굵게 */
+  font: bold ;
+}
+.navbar-brand{
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: black;
+  overflow: hidden;
+}
+#logo {
+  display: flex;               /* flex로 텍스트 위치 조절 */
+  align-items: center;         /* 세로 가운데 정렬 */
+  justify-content: flex-end;   /* 텍스트 오른쪽 정렬 */
+  background-image: url('/../images/logo_blue.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 10px 20px;
+  text-decoration: none;
+  width: 150px;
+  height: 60px;
+  flex-shrink: 0;
+}
+
+/* 카드 그림자 디자인 */
+.card.mb-3{
+  box-shadow: 0px 0px 5px #444
+}
+
+#calendar {
+    max-width: 60%;
+    margin: 40px auto;
+    height: 800px; /* 캘린더가 제대로 보이도록 높이 지정 */
+  }
+  
+  #fc-dom-1 {
+    background-color: white !important;
+    font-weight: 700; /* 굵게 */
+    font-family: 'Noto Sans KR', 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+    font-size: 3rem; /* 크기 키우기 */
+    color: #1a1a1a; /* 어두운 회색 */
+    letter-spacing: 0.05em; /* 자간 약간 띄우기 */
+    padding: 8px 12px;
+    user-select: none; /* 드래그 방지 */
+  }
+    
+    /* 일요일 날짜 빨간색 */
+    .fc-day a {
+        color: black;
+        text-decoration: none;
+      }
+
+    .fc-day-sun a {
+        color: red;
+        text-decoration: none;
+      }
+      
+      /* 토요일 날짜 파란색 */
+      .fc-day-sat a {
+        color: blue;
+        text-decoration: none;
+      }
+
+      /* 일정 디자인 변경 */
+      .fc-event-main{
+        height: auto;
+      }
+
+      /* 폰트설정 */
+      body, .fc {
+        font-family: 'Noto Sans KR', 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+        background-color: white !important;
+      }
+
+      /* 디자인 개선 */
+      .fc-event {
+        background-color: blue !important; /* 파란색 톤 */
+        border: none !important;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+        color: #f0f0f0 !important;
+        font-weight: 600;
+        padding: 6px 8px;
+        font-size: 0.85em;
+        line-height: 1.2em;
+        overflow-wrap: break-word;
+        cursor: default;
+      }
+
+      /* 오늘 이벤트
+      .fc-event-today>.fc-event-main{
+        background-color: rgb(0, 225, 255);
+        color: black;
+      } */

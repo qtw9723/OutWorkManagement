@@ -1,0 +1,4 @@
+<?
+$stmt = null;
+$conn = null;
+?>

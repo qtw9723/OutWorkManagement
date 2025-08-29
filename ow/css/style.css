@@ -1,0 +1,108 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR&display=swap');
+
+.nav-link{
+  font-size: 2rem;
+}
+
+/* 로고 css */
+.logotext{
+  align-items: center;  /* 세로 중앙 정렬 */
+  justify-content: center;
+  text-decoration: none;
+  color: black;
+  overflow: hidden;
+  margin-left: 16px;
+  font-weight: 700; /* 굵게 */
+  font: bold ;
+}
+.navbar-brand{
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: black;
+  overflow: hidden;
+}
+#logo {
+  display: flex;               /* flex로 텍스트 위치 조절 */
+  align-items: center;         /* 세로 가운데 정렬 */
+  justify-content: flex-end;   /* 텍스트 오른쪽 정렬 */
+  background-image: url('/../images/logo_blue.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 10px 20px;
+  text-decoration: none;
+  width: 150px;
+  height: 60px;
+  flex-shrink: 0;
+}
+
+#calendar {
+    max-width: 70%;
+    margin: 40px auto;
+    height: 800px; /* 캘린더가 제대로 보이도록 높이 지정 */
+    right: 0%;
+    border: 2px solid black;
+    border-radius: 6px;
+  }
+
+  #fc-dom-1 {
+    background-color: white !important;
+    font-weight: 700; /* 굵게 */
+    font-family: 'Noto Sans KR', 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+    font-size: 3rem; /* 크기 키우기 */
+    color: #1a1a1a; /* 어두운 회색 */
+    letter-spacing: 0.05em; /* 자간 약간 띄우기 */
+    padding: 8px 12px;
+    user-select: none; /* 드래그 방지 */
+  }
+  
+    /* 일요일 날짜 빨간색 */
+    .fc-day a {
+        color: black;
+        text-decoration: none;
+      }
+
+    .fc-day-sun a {
+        color: red;
+        text-decoration: none;
+      }
+      
+      /* 토요일 날짜 파란색 */
+      .fc-day-sat a {
+        color: blue;
+        text-decoration: none;
+      }
+
+      /* 일정 디자인 변경 */
+      .fc-event-main{
+        height: auto;
+      }
+
+      /* 폰트설정 */
+      body, .fc {
+        font-family: 'Noto Sans KR', 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+        background-color: white !important;
+      }
+
+      /* 디자인 개선 */
+      .fc-event {
+        background-color: blue !important; /* 파란색 톤 */
+        border: none !important;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+        color: #f0f0f0 !important;
+        font-weight: 600;
+        padding: 6px 8px;
+        font-size: 0.85em;
+        line-height: 1.2em;
+        overflow-wrap: break-word;
+        cursor: default;
+      }
+
+      /* 오늘 이벤트
+      .fc-event-today>.fc-event-main{
+        background-color: rgb(0, 225, 255);
+        color: black;
+      } */
